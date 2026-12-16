@@ -1,0 +1,12 @@
+{
+  "name": "aetherframe/laravel",
+  "description": "create aetherframe embeds in laravel and render their permalinks with a blade component.",
+  "type": "library",
+  "keywords": ["aetherframe", "laravel", "blade", "embed", "iframe"],
+  "homepage": "https://aetherframe.io",
+  "license": "MIT",
+  "support": {"docs": "https://docs.aetherframe.io/sdks/laravel/"},
+  "require": {"php": "^8.2", "aetherframe/php": "^1.0", "illuminate/config": "^12.0 || ^13.0", "illuminate/support": "^12.0 || ^13.0", "illuminate/http": "^12.0 || ^13.0", "illuminate/view": "^12.0 || ^13.0"},
+  "autoload": {"psr-4": {"Aetherframe\\Laravel\\": "src/"}},
+  "extra": {"laravel": {"providers": ["Aetherframe\\Laravel\\AetherframeServiceProvider"]}}
+}
